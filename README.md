@@ -16,6 +16,3 @@
    - Технические характеристики
 
 
-gdf_cities = gpd.GeoDataFrame(
-    cities,
-    geometry=gpd.points_from_xy
